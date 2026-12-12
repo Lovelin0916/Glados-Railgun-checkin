@@ -115,8 +115,8 @@ class Config:
     """默认是否输出详细响应"""
     DEFAULT_VERBOSE = False
 
-    """默认域名"""
-    DOMAINS = ["glados.cloud", "railgun.info"]
+    """Action 只签到 railgun.info，不再请求 glados.cloud。"""
+    DOMAINS = ["railgun.info"]
 
     """兑换计划列表"""
     EXCHANGE_PLANS = {
